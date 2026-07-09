@@ -63,6 +63,9 @@ All fixes must be implemented locally.
 6. Verify the fix.
 7. Run relevant tests if available.
 8. Ensure no regressions are introduced.
+9. Commit the verified fix.
+10. Push the branch.
+11. Create a pull request targeting `upstream/development`.
 
 Example:
 
@@ -112,6 +115,20 @@ Use Agent Browser for UI verification when appropriate.
 
 ---
 
+# Pull Request
+
+When the ticket is resolved, create a pull request against `upstream/development`.
+
+The PR description must clearly answer:
+
+* Why this PR is needed
+* What was done in the PR
+* Acceptance criteria
+
+Write acceptance criteria for the PR reviewer: clear steps or conditions they can use to verify the PR. Do not use acceptance criteria to list verification already performed by the implementer.
+
+---
+
 # Deliverables
 
 Provide a report containing:
@@ -147,6 +164,8 @@ List every modified file with a short explanation.
 * Branch name
 * Commit message
 * Pull request title
+* Pull request URL
+* Pull request description
 
 ---
 
@@ -159,4 +178,6 @@ A support ticket is considered resolved when:
 * The root cause has been confirmed.
 * A minimal, safe fix has been implemented locally.
 * The fix has been verified.
+* A pull request has been created against `upstream/development`.
+* The pull request description explains why the PR is needed, what was done, and the acceptance criteria.
 * A complete technical report has been produced.

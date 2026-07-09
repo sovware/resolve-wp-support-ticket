@@ -15,6 +15,7 @@ The skill is designed for WordPress plugin development teams and is particularly
 * 🌿 Creates a new Git branch from `upstream/development`.
 * 🛠 Reproduces issues locally before implementing fixes.
 * ✅ Verifies the fix and checks for regressions.
+* 🔀 Creates a pull request targeting `upstream/development` after the ticket is resolved.
 * 📝 Produces a structured technical investigation report.
 * 🎯 Encourages minimal, focused code changes.
 
@@ -138,7 +139,9 @@ The skill will automatically:
 8. Identify the confirmed root cause.
 9. Implement a minimal and safe fix.
 10. Verify the fix and perform regression testing.
-11. Produce a structured technical report summarizing the investigation and implementation.
+11. Commit and push the verified fix.
+12. Create a pull request targeting `upstream/development` with a description covering why the PR is needed, what was done, and reviewer-facing acceptance criteria.
+13. Produce a structured technical report summarizing the investigation and implementation.
 
 ---
 
@@ -157,7 +160,9 @@ After completing the investigation, the skill produces a report containing:
 * Remaining risks (if any)
 * Suggested Git branch name
 * Suggested commit message
-* Suggested pull request title
+* Pull request title
+* Pull request URL
+* Pull request description with why it is needed, what was done, and acceptance criteria that explain how a reviewer can verify the PR
 
 ---
 
